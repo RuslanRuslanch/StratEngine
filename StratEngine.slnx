@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../TheLastDusk/TheLastDusk.csproj" />
+  <Project Path="StratEngine.csproj" />
+</Solution>
